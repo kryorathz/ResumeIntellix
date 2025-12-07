@@ -1,0 +1,5 @@
+{
+  "name": "ResumeIntelliX",
+  "description": "AI-Powered Multi-Format Resume Extractor using Gemini 2.5 Flash for high-precision parsing of PDFs and Images into structured JSON.",
+  "requestFramePermissions": []
+}
